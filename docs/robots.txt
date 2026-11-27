@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/cleaning-khlyj-tjary-dubai-2/sitemap.xml
